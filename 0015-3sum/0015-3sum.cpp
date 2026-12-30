@@ -8,7 +8,7 @@ public:
     for(int i=0;i<nums.size();i++){
     int first=i+1;
     int last=nums.size()-1;
-    while(first<last && first<nums.size() && last>=0 ){
+    while(first<last && first<nums.size()  ){
     int sum=nums[i]+nums[first]+nums[last];
     if(sum==0){
     vector<int>v={nums[i],nums[first],nums[last]};
